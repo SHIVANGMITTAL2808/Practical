@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Spotlight</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef6f5;
+            margin: 20px;
+        }
+        .container {
+            background-color: #f7fbfb;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+            padding: 25px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 24px;
+            color: #1a3a3a;
+        }
+        .subtitle {
+            color: #777;
+            font-size: 13px;
+            margin: 5px 0 20px 0;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+        }
+        .banner {
+            height: 90px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .blue { background-color: #5b6abf; }
+        .green { background-color: #5a7d5a; }
+        .purple { background-color: #8e7cc3; }
+        .brown { background-color: #a67c6b; }
+        .avatar {
+            width: 55px;
+            height: 55px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: #333;
+        }
+        .card h3 {
+            margin: 12px 0 5px 0;
+            font-size: 15px;
+        }
+        .card p {
+            margin: 3px 0;
+            font-size: 11px;
+            color: #777;
+        }
+        button {
+            width: 100%;
+            background-color: #eef2f2;
+            border: none;
+            padding: 8px;
+            margin: 12px 0;
+            font-size: 11px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Tablet */
+        @media (max-width: 1024px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        /* Mobile */
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>STUDENT SPOTLIGHT</h1>
+    <p class="subtitle">Responsive profile cards • Desktop / tablet / mobile layout preview</p>
+
+    <div class="grid">
+        <div class="card">
+            <div class="banner blue"><div class="avatar">AS</div></div>
+            <h3>Aanya Singh</h3>
+            <p>CSE - AIML</p>
+            <p>Roll No. 24AI1001</p>
+            <button>VIEW PROFILE</button>
+            <p>Student • Active</p>
+        </div>
+
+        <div class="card">
+            <div class="banner green"><div class="avatar">RK</div></div>
+            <h3>Rohan Kumar</h3>
+            <p>Information Tech</p>
+            <p>Roll No. 24IT1008</p>
+            <button>VIEW PROFILE</button>
+            <p>Student • Active</p>
+        </div>
+
+        <div class="card">
+            <div class="banner purple"><div class="avatar">PM</div></div>
+            <h3>Priya Mehta</h3>
+            <p>Data Science</p>
+            <p>Roll No. 24DS1014</p>
+            <button>VIEW PROFILE</button>
+            <p>Student • Active</p>
+        </div>
+
+        <div class="card">
+            <div class="banner brown"><div class="avatar">AV</div></div>
+            <h3>Aditya Verma</h3>
+            <p>Computer Science</p>
+            <p>Roll No. 24CS1020</p>
+            <button>VIEW PROFILE</button>
+            <p>Student • Active</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
